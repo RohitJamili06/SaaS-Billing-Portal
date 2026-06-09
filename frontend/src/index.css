@@ -1,0 +1,58 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap');
+
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-950 font-sans transition-colors duration-200 antialiased;
+  }
+  
+  .dark body {
+    @apply bg-dark-950 text-slate-100;
+  }
+}
+
+/* Scrollbar customizations */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-200 dark:bg-dark-800 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-300 dark:bg-dark-700;
+}
+
+/* Glassmorphism Panel styles */
+.glass-panel {
+  @apply bg-white/80 dark:bg-dark-900/70 backdrop-blur-md border border-slate-200/50 dark:border-dark-800/40;
+}
+
+/* Glow highlights */
+.brand-glow {
+  box-shadow: 0 0 25px -5px rgba(90, 85, 242, 0.3);
+}
+
+.brand-glow-hover:hover {
+  box-shadow: 0 0 30px -2px rgba(90, 85, 242, 0.45);
+}
+
+/* Soft floating animation for hero mockup */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-12px);
+  }
+}
+
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+

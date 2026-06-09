@@ -1,0 +1,21 @@
+# Dependency directories
+node_modules/
+**/node_modules/
+
+# Environment files and secrets (Database credentials, keys)
+.env
+**/*.env
+**/*.env.*
+!**/.env.example
+
+# Production builds
+dist/
+**/dist/
+
+# System and logs
+npm-debug.log*
+.yarn-integrity
+.DS_Store
+Thumbs.db
+.gemini/
+.system_generated/
